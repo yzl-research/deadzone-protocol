@@ -1,0 +1,102 @@
+name: Godot Auto QA & Playtest Screenshots
+
+on:
+  push:
+    branches: [ "main", "master" ]
+  pull_request:
+  workflow_dispatch:
+
+env:
+  # 如需切换 Godot 版本，只需修改下方这一行版本号即可
+  GODOT_VERSION: "4.7.2-stable"
+
+jobs:
+  auto-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Install System Dependencies (Xvfb + Mesa + CJK Fonts)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq xvfb libgl1-mesa-dri mesa-utils fonts-noto-cjk python3-pil unzip curl
+
+      - name: Cache Godot Binary
+        id: godot-cache
+        uses: actions/cache@v4
+        with:
+          path: /opt/godot
+          key: godot-linux-${{ env.GODOT_VERSION }}
+
+      - name: Download Official Godot Engine
+        if: steps.godot-cache.outputs.cache-hit != 'true'
+        run: |
+          set -e
+          sudo mkdir -p /opt/godot
+          URL="https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_linux.x86_64.zip"
+          echo "Downloading Godot from: ${URL}"
+          if ! curl -fsSL "${URL}" -o /tmp/godot.zip; then
+            echo "::error::Failed to download Godot from ${URL}. Please verify GODOT_VERSION in .github/workflows/godot_auto_qa.yml."
+            exit 1
+          fi
+          sudo unzip -q -o /tmp/godot.zip -d /opt/godot
+          sudo mv /opt/godot/Godot_v${GODOT_VERSION}_linux.x86_64 /opt/godot/godot
+          sudo chmod +x /opt/godot/godot
+          rm -f /tmp/godot.zip
+
+      - name: Expose Godot on PATH
+        run: |
+          sudo ln -sf /opt/godot/godot /usr/local/bin/godot
+          godot --version
+
+      - name: Prepare Output Directory
+        run: mkdir -p qa_output
+
+      - name: Godot Headless Import
+        run: godot --headless --path . --import
+
+      - name: Run V51.0 Static Asset Audit
+        run: godot --headless --path . -s tests/v51_0_audit_runner.gd
+
+      - name: Run Auto Playtest Bot & Capture Real Screenshots
+        run: |
+          set +e
+          timeout 180 xvfb-run -a -s "-screen 0 720x1280x24"             env LIBGL_ALWAYS_SOFTWARE=1             godot --path . --rendering-driver opengl3 -s tests/auto_playtest_bot.gd             2>&1 | tee qa_output/godot_run.log
+          BOT_RC=${PIPESTATUS[0]}
+          echo "BOT_EXIT_CODE=${BOT_RC}" >> qa_output/godot_run.log
+          exit 0
+
+      - name: Build QA Contact Sheet JPG
+        run: python3 tests/build_qa_contact_sheet.py
+
+      - name: Summarize Log Errors
+        if: always()
+        run: |
+          {
+            echo "## Deadzone Protocol · Auto QA Summary"
+            echo ""
+            if [ -f qa_output/qa_metrics.json ]; then
+              echo '```json'
+              cat qa_output/qa_metrics.json
+              echo ""
+              echo '```'
+            fi
+            echo "### Log Error Scan"
+            SCRIPT_ERR=$(grep -c "SCRIPT ERROR" qa_output/godot_run.log || true)
+            PARSE_ERR=$(grep -c "Parse Error" qa_output/godot_run.log || true)
+            NULL_ERR=$(grep -c "Null instance" qa_output/godot_run.log || true)
+            echo "- SCRIPT ERROR: ${SCRIPT_ERR}"
+            echo "- Parse Error: ${PARSE_ERR}"
+            echo "- Null instance: ${NULL_ERR}"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload QA Report Artifact (7 days)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-report
+          path: qa_output/
+          retention-days: 7

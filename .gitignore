@@ -1,0 +1,9 @@
+# Godot generated cache
+.godot/
+
+# Auto QA screenshots & logs
+qa_output/
+
+# Python cache
+__pycache__/
+*.py[cod]

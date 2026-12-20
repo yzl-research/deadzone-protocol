@@ -1,0 +1,3314 @@
+{
+  "version": "v50.1",
+  "total_images": 366,
+  "category_counts": {
+    "env": 7,
+    "lights": 2,
+    "props_sprites": 20,
+    "characters": 52,
+    "props": 8,
+    "skins": 180,
+    "weapons": 24,
+    "ui": 31,
+    "ui_icons": 16,
+    "ui_tactical": 6,
+    "ui_wasteland": 7,
+    "vfx": 13
+  },
+  "files": [
+    {
+      "path": "assets/env/ground_asphalt.png",
+      "category": "env",
+      "size": "512x512",
+      "orig_mode": "RGB",
+      "sat_before": 0.0927,
+      "sat_after": 0.0713,
+      "corners_alpha_zero": false
+    },
+    {
+      "path": "assets/env/ground_biolab.png",
+      "category": "env",
+      "size": "512x512",
+      "orig_mode": "RGB",
+      "sat_before": 0.1493,
+      "sat_after": 0.0585,
+      "corners_alpha_zero": false
+    },
+    {
+      "path": "assets/env/ground_city_tide.png",
+      "category": "env",
+      "size": "512x512",
+      "orig_mode": "RGB",
+      "sat_before": 0.0872,
+      "sat_after": 0.0704,
+      "corners_alpha_zero": false
+    },
+    {
+      "path": "assets/env/ground_highway.png",
+      "category": "env",
+      "size": "512x512",
+      "orig_mode": "RGB",
+      "sat_before": 0.0798,
+      "sat_after": 0.1093,
+      "corners_alpha_zero": false
+    },
+    {
+      "path": "assets/env/ground_reactor.png",
+      "category": "env",
+      "size": "512x512",
+      "orig_mode": "RGB",
+      "sat_before": 0.1671,
+      "sat_after": 0.0889,
+      "corners_alpha_zero": false
+    },
+    {
+      "path": "assets/env/ground_titan_wall.png",
+      "category": "env",
+      "size": "512x512",
+      "orig_mode": "RGB",
+      "sat_before": 0.1108,
+      "sat_after": 0.114,
+      "corners_alpha_zero": false
+    },
+    {
+      "path": "assets/env/ground_zero_hive.png",
+      "category": "env",
+      "size": "512x512",
+      "orig_mode": "RGB",
+      "sat_before": 0.0931,
+      "sat_after": 0.1125,
+      "corners_alpha_zero": false
+    },
+    {
+      "path": "assets/lights/flashlight_cone.png",
+      "category": "lights",
+      "size": "256x256",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1608,
+      "sat_after": 0.1033,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/lights/radial_glow.png",
+      "category": "lights",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.0,
+      "sat_after": 0.0522,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/airdrop_crate.png",
+      "category": "props_sprites",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.285,
+      "sat_after": 0.2362,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/ally_minion_walk4.png",
+      "category": "characters",
+      "size": "512x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2453,
+      "sat_after": 0.2283,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/blade_crescent.png",
+      "category": "props_sprites",
+      "size": "96x96",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3216,
+      "sat_after": 0.2785,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/blade_scythe.png",
+      "category": "props_sprites",
+      "size": "56x56",
+      "orig_mode": "RGBA",
+      "sat_before": 0.33,
+      "sat_after": 0.2892,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/car_wreck.png",
+      "category": "props_sprites",
+      "size": "256x256",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3198,
+      "sat_after": 0.2862,
+      "corners_alpha_zero": false
+    },
+    {
+      "path": "assets/sprites/drone_v4.png",
+      "category": "props_sprites",
+      "size": "112x112",
+      "orig_mode": "RGBA",
+      "sat_before": 0.0964,
+      "sat_after": 0.0871,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/hero_base.png",
+      "category": "characters",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1657,
+      "sat_after": 0.2168,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/hero_base_walk4.png",
+      "category": "characters",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1636,
+      "sat_after": 0.2105,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/hero_bio.png",
+      "category": "characters",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1952,
+      "sat_after": 0.2369,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/hero_bio_walk4.png",
+      "category": "characters",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1994,
+      "sat_after": 0.2313,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/hero_demo.png",
+      "category": "characters",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3681,
+      "sat_after": 0.3241,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/hero_demo_walk4.png",
+      "category": "characters",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3631,
+      "sat_after": 0.319,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/hero_infected.png",
+      "category": "characters",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1614,
+      "sat_after": 0.1496,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/hero_infected_walk4.png",
+      "category": "characters",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1668,
+      "sat_after": 0.1498,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/hero_mech.png",
+      "category": "characters",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2358,
+      "sat_after": 0.1072,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/hero_mech_walk4.png",
+      "category": "characters",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2397,
+      "sat_after": 0.105,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/hero_phantom.png",
+      "category": "characters",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1468,
+      "sat_after": 0.126,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/hero_phantom_walk4.png",
+      "category": "characters",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1435,
+      "sat_after": 0.1241,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/hive_core.png",
+      "category": "props_sprites",
+      "size": "160x160",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4805,
+      "sat_after": 0.4046,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/missile.png",
+      "category": "props_sprites",
+      "size": "96x48",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3526,
+      "sat_after": 0.3051,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/molotov_bottle.png",
+      "category": "props_sprites",
+      "size": "96x96",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4734,
+      "sat_after": 0.3719,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pet_bio_blue.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2253,
+      "sat_after": 0.2346,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pet_bio_gold.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4903,
+      "sat_after": 0.3657,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pet_broodling.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.6698,
+      "sat_after": 0.509,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pet_cat.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4109,
+      "sat_after": 0.2872,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pet_crab.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.206,
+      "sat_after": 0.1608,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pet_demo_blue.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1898,
+      "sat_after": 0.1452,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pet_demo_gold.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4391,
+      "sat_after": 0.3485,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pet_dragon.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4401,
+      "sat_after": 0.3125,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pet_drone.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2689,
+      "sat_after": 0.1014,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pet_hound.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1765,
+      "sat_after": 0.198,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pet_infected_blue.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2434,
+      "sat_after": 0.1444,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pet_infected_pink.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.6441,
+      "sat_after": 0.4903,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pet_mech_blue.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1348,
+      "sat_after": 0.1528,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pet_mech_gold.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4041,
+      "sat_after": 0.3084,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pet_owl.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3102,
+      "sat_after": 0.1832,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pet_phantom_blue.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2892,
+      "sat_after": 0.0897,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pet_phantom_gold.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3029,
+      "sat_after": 0.2032,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pet_salamander.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3907,
+      "sat_after": 0.3285,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pet_turtle.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1616,
+      "sat_after": 0.1505,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pet_wolf.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1867,
+      "sat_after": 0.1409,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pickup_magnet.png",
+      "category": "props_sprites",
+      "size": "96x96",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4172,
+      "sat_after": 0.3632,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pickup_medkit.png",
+      "category": "props_sprites",
+      "size": "96x96",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3695,
+      "sat_after": 0.3051,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pickup_serum.png",
+      "category": "props_sprites",
+      "size": "96x96",
+      "orig_mode": "RGBA",
+      "sat_before": 0.304,
+      "sat_after": 0.2687,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pickup_xp_blue.png",
+      "category": "props_sprites",
+      "size": "64x64",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2684,
+      "sat_after": 0.147,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pickup_xp_gold.png",
+      "category": "props_sprites",
+      "size": "80x80",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3641,
+      "sat_after": 0.3017,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/pickup_xp_purple.png",
+      "category": "props_sprites",
+      "size": "72x72",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3353,
+      "sat_after": 0.2735,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/props/prop_aura_magnet.png",
+      "category": "props",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3563,
+      "sat_after": 0.3029,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/props/prop_aura_medkit.png",
+      "category": "props",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3758,
+      "sat_after": 0.3126,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/props/prop_aura_serum.png",
+      "category": "props",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1442,
+      "sat_after": 0.1608,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/props/prop_beacon_lamp.png",
+      "category": "props",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4079,
+      "sat_after": 0.3259,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/props/prop_blackbox.png",
+      "category": "props",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1684,
+      "sat_after": 0.1907,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/props/prop_emp_tower.png",
+      "category": "props",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3259,
+      "sat_after": 0.2988,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/props/prop_fuel_drum.png",
+      "category": "props",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4756,
+      "sat_after": 0.3898,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/props/prop_valve_plate.png",
+      "category": "props",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.296,
+      "sat_after": 0.2729,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/rocket_thermo.png",
+      "category": "props_sprites",
+      "size": "56x28",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3672,
+      "sat_after": 0.3058,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/saw_blade.png",
+      "category": "props_sprites",
+      "size": "96x96",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3188,
+      "sat_after": 0.2848,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/saw_plasma.png",
+      "category": "props_sprites",
+      "size": "56x56",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4545,
+      "sat_after": 0.3725,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1451,
+      "sat_after": 0.1603,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1508,
+      "sat_after": 0.1658,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_demo_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.197,
+      "sat_after": 0.1852,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_demo_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1859,
+      "sat_after": 0.1795,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_demo_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2892,
+      "sat_after": 0.3315,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_demo_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2898,
+      "sat_after": 0.3319,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_demo_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2048,
+      "sat_after": 0.2492,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_demo_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2068,
+      "sat_after": 0.2465,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3766,
+      "sat_after": 0.3817,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3808,
+      "sat_after": 0.3831,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_infected_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1898,
+      "sat_after": 0.1685,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_infected_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2042,
+      "sat_after": 0.1811,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_infected_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2689,
+      "sat_after": 0.3045,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_infected_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2824,
+      "sat_after": 0.3091,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_infected_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.238,
+      "sat_after": 0.2437,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_infected_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2331,
+      "sat_after": 0.2421,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_mech_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2369,
+      "sat_after": 0.1445,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_mech_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2371,
+      "sat_after": 0.1465,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_mech_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2883,
+      "sat_after": 0.3282,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_mech_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2985,
+      "sat_after": 0.3336,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_mech_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2158,
+      "sat_after": 0.2387,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_mech_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2118,
+      "sat_after": 0.2395,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_phantom_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2381,
+      "sat_after": 0.199,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_phantom_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2345,
+      "sat_after": 0.1968,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_phantom_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2909,
+      "sat_after": 0.3209,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_phantom_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2897,
+      "sat_after": 0.321,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_phantom_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.222,
+      "sat_after": 0.2095,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_phantom_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2213,
+      "sat_after": 0.2149,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2507,
+      "sat_after": 0.2813,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2547,
+      "sat_after": 0.2802,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_universal_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1865,
+      "sat_after": 0.1791,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_universal_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1892,
+      "sat_after": 0.1798,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_universal_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2547,
+      "sat_after": 0.2982,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_universal_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2903,
+      "sat_after": 0.31,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_universal_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2448,
+      "sat_after": 0.247,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_bio_universal_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2418,
+      "sat_after": 0.2469,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_bio_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2855,
+      "sat_after": 0.1576,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_bio_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2869,
+      "sat_after": 0.1546,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_bio_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4282,
+      "sat_after": 0.3877,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_bio_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4234,
+      "sat_after": 0.3875,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_bio_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3214,
+      "sat_after": 0.3047,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_bio_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3184,
+      "sat_after": 0.2999,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2841,
+      "sat_after": 0.1334,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2898,
+      "sat_after": 0.1316,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2907,
+      "sat_after": 0.3556,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2868,
+      "sat_after": 0.3495,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_infected_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2744,
+      "sat_after": 0.1813,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_infected_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2742,
+      "sat_after": 0.18,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_infected_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3681,
+      "sat_after": 0.3649,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_infected_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3754,
+      "sat_after": 0.3638,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_infected_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3062,
+      "sat_after": 0.2742,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_infected_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.306,
+      "sat_after": 0.2759,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_mech_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3155,
+      "sat_after": 0.1714,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_mech_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3148,
+      "sat_after": 0.1659,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_mech_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3673,
+      "sat_after": 0.3673,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_mech_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3716,
+      "sat_after": 0.3707,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_mech_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2657,
+      "sat_after": 0.278,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_mech_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2667,
+      "sat_after": 0.2753,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_phantom_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2406,
+      "sat_after": 0.163,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_phantom_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2416,
+      "sat_after": 0.1602,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_phantom_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.355,
+      "sat_after": 0.3617,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_phantom_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3518,
+      "sat_after": 0.3585,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_phantom_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.242,
+      "sat_after": 0.2386,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_phantom_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.241,
+      "sat_after": 0.2389,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2467,
+      "sat_after": 0.2801,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2452,
+      "sat_after": 0.2784,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_universal_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2833,
+      "sat_after": 0.145,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_universal_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2699,
+      "sat_after": 0.1471,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_universal_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3335,
+      "sat_after": 0.3521,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_universal_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3492,
+      "sat_after": 0.3591,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_universal_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3017,
+      "sat_after": 0.2878,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_demo_universal_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2974,
+      "sat_after": 0.2834,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_bio_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3278,
+      "sat_after": 0.2553,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_bio_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3276,
+      "sat_after": 0.2528,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_bio_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3678,
+      "sat_after": 0.3424,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_bio_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3639,
+      "sat_after": 0.3394,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_bio_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3289,
+      "sat_after": 0.2519,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_bio_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3303,
+      "sat_after": 0.2513,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2478,
+      "sat_after": 0.1685,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2478,
+      "sat_after": 0.167,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_demo_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.299,
+      "sat_after": 0.2421,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_demo_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2956,
+      "sat_after": 0.2392,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_demo_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2921,
+      "sat_after": 0.2722,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_demo_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2947,
+      "sat_after": 0.2742,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_demo_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2359,
+      "sat_after": 0.1998,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_demo_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2322,
+      "sat_after": 0.1945,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3984,
+      "sat_after": 0.3821,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4025,
+      "sat_after": 0.3854,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_mech_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3447,
+      "sat_after": 0.2414,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_mech_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3446,
+      "sat_after": 0.2419,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_mech_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3012,
+      "sat_after": 0.2956,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_mech_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2994,
+      "sat_after": 0.2932,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_mech_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.229,
+      "sat_after": 0.2054,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_mech_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2306,
+      "sat_after": 0.2066,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_phantom_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.247,
+      "sat_after": 0.1836,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_phantom_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2438,
+      "sat_after": 0.1825,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_phantom_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3201,
+      "sat_after": 0.26,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_phantom_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3198,
+      "sat_after": 0.2617,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_phantom_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2403,
+      "sat_after": 0.2112,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_phantom_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2416,
+      "sat_after": 0.2096,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3127,
+      "sat_after": 0.3023,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3079,
+      "sat_after": 0.2965,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_universal_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2457,
+      "sat_after": 0.1852,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_universal_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2394,
+      "sat_after": 0.1797,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_universal_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4106,
+      "sat_after": 0.394,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_universal_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4084,
+      "sat_after": 0.3895,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_universal_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2799,
+      "sat_after": 0.292,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_infected_universal_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2844,
+      "sat_after": 0.2929,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_bio_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3035,
+      "sat_after": 0.2624,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_bio_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3132,
+      "sat_after": 0.2659,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_bio_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3013,
+      "sat_after": 0.2458,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_bio_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2953,
+      "sat_after": 0.2474,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_bio_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2956,
+      "sat_after": 0.2414,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_bio_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.294,
+      "sat_after": 0.2383,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2469,
+      "sat_after": 0.1741,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2413,
+      "sat_after": 0.1712,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_demo_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2765,
+      "sat_after": 0.2411,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_demo_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2878,
+      "sat_after": 0.2478,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_demo_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3491,
+      "sat_after": 0.264,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_demo_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3482,
+      "sat_after": 0.2673,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_demo_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2888,
+      "sat_after": 0.2253,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_demo_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.289,
+      "sat_after": 0.224,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2783,
+      "sat_after": 0.2013,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2797,
+      "sat_after": 0.1959,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_infected_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2385,
+      "sat_after": 0.2262,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_infected_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2383,
+      "sat_after": 0.2239,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_infected_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.313,
+      "sat_after": 0.2363,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_infected_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.31,
+      "sat_after": 0.2353,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_infected_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2728,
+      "sat_after": 0.2364,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_infected_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2752,
+      "sat_after": 0.2302,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_phantom_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3004,
+      "sat_after": 0.2676,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_phantom_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3032,
+      "sat_after": 0.271,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_phantom_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.292,
+      "sat_after": 0.2425,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_phantom_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2977,
+      "sat_after": 0.2456,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_phantom_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2577,
+      "sat_after": 0.2085,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_phantom_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2538,
+      "sat_after": 0.207,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2663,
+      "sat_after": 0.2116,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2672,
+      "sat_after": 0.2107,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_universal_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2379,
+      "sat_after": 0.2158,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_universal_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2415,
+      "sat_after": 0.2192,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_universal_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2847,
+      "sat_after": 0.2356,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_universal_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3106,
+      "sat_after": 0.2499,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_universal_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2884,
+      "sat_after": 0.2161,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_mech_universal_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2868,
+      "sat_after": 0.2156,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_bio_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4599,
+      "sat_after": 0.3484,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_bio_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.462,
+      "sat_after": 0.3446,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_bio_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4027,
+      "sat_after": 0.2589,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_bio_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4024,
+      "sat_after": 0.2568,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_bio_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4385,
+      "sat_after": 0.2893,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_bio_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4334,
+      "sat_after": 0.2882,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2821,
+      "sat_after": 0.2531,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2805,
+      "sat_after": 0.2499,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_demo_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3737,
+      "sat_after": 0.3047,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_demo_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3705,
+      "sat_after": 0.3019,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_demo_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3878,
+      "sat_after": 0.2508,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_demo_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3923,
+      "sat_after": 0.2506,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_demo_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.341,
+      "sat_after": 0.2494,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_demo_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3428,
+      "sat_after": 0.2487,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2356,
+      "sat_after": 0.1966,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2304,
+      "sat_after": 0.1901,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_infected_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4101,
+      "sat_after": 0.3206,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_infected_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4129,
+      "sat_after": 0.3216,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_infected_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3864,
+      "sat_after": 0.2431,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_infected_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3888,
+      "sat_after": 0.2496,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_infected_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4196,
+      "sat_after": 0.2874,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_infected_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4193,
+      "sat_after": 0.2862,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_mech_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2948,
+      "sat_after": 0.2589,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_mech_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2918,
+      "sat_after": 0.2587,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_mech_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4157,
+      "sat_after": 0.2676,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_mech_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.412,
+      "sat_after": 0.2657,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_mech_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4045,
+      "sat_after": 0.2701,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_mech_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4035,
+      "sat_after": 0.2692,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2435,
+      "sat_after": 0.2574,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_phantom_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2366,
+      "sat_after": 0.258,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_universal_blue.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2312,
+      "sat_after": 0.1913,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_universal_blue_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2291,
+      "sat_after": 0.1884,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_universal_gold.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2146,
+      "sat_after": 0.3033,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_universal_gold_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.22,
+      "sat_after": 0.2996,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_universal_pink.png",
+      "category": "skins",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1583,
+      "sat_after": 0.2113,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/skins/skin_universal_pink_walk4.png",
+      "category": "skins",
+      "size": "576x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1567,
+      "sat_after": 0.2109,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/turret_base.png",
+      "category": "props_sprites",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1182,
+      "sat_after": 0.1497,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/turret_head.png",
+      "category": "props_sprites",
+      "size": "64x48",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2059,
+      "sat_after": 0.2184,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/turret_v4.png",
+      "category": "props_sprites",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1353,
+      "sat_after": 0.1614,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_acid_spit.png",
+      "category": "weapons",
+      "size": "256x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3352,
+      "sat_after": 0.2747,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_arc.png",
+      "category": "weapons",
+      "size": "256x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1849,
+      "sat_after": 0.1418,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_armory_bio_gold.png",
+      "category": "weapons",
+      "size": "256x256",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4961,
+      "sat_after": 0.3781,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_armory_bio_pink.png",
+      "category": "weapons",
+      "size": "256x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.307,
+      "sat_after": 0.2763,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_armory_demo_gold.png",
+      "category": "weapons",
+      "size": "256x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3404,
+      "sat_after": 0.3006,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_armory_demo_pink.png",
+      "category": "weapons",
+      "size": "256x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2596,
+      "sat_after": 0.238,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_armory_gen_gold.png",
+      "category": "weapons",
+      "size": "256x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3676,
+      "sat_after": 0.2825,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_armory_gen_pink.png",
+      "category": "weapons",
+      "size": "256x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2324,
+      "sat_after": 0.219,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_armory_infected_gold.png",
+      "category": "weapons",
+      "size": "256x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4625,
+      "sat_after": 0.3722,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_armory_infected_pink.png",
+      "category": "weapons",
+      "size": "256x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3764,
+      "sat_after": 0.2963,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_armory_mech_gold.png",
+      "category": "weapons",
+      "size": "256x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3676,
+      "sat_after": 0.2821,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_armory_mech_pink.png",
+      "category": "weapons",
+      "size": "256x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2565,
+      "sat_after": 0.1881,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_armory_phantom_gold.png",
+      "category": "weapons",
+      "size": "256x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3676,
+      "sat_after": 0.2829,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_armory_phantom_pink.png",
+      "category": "weapons",
+      "size": "256x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3014,
+      "sat_after": 0.1578,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_blade.png",
+      "category": "weapons",
+      "size": "256x256",
+      "orig_mode": "RGBA",
+      "sat_before": 0.337,
+      "sat_after": 0.3067,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_blood_leech.png",
+      "category": "weapons",
+      "size": "256x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3657,
+      "sat_after": 0.33,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_bone_spike.png",
+      "category": "weapons",
+      "size": "256x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3682,
+      "sat_after": 0.333,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_bone_whip.png",
+      "category": "weapons",
+      "size": "256x256",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3227,
+      "sat_after": 0.3044,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_frost.png",
+      "category": "weapons",
+      "size": "256x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.234,
+      "sat_after": 0.097,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_missile.png",
+      "category": "weapons",
+      "size": "256x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1812,
+      "sat_after": 0.1999,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_molotov.png",
+      "category": "weapons",
+      "size": "256x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2862,
+      "sat_after": 0.2767,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_rifle.png",
+      "category": "weapons",
+      "size": "256x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1172,
+      "sat_after": 0.1452,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_rifle_super.png",
+      "category": "weapons",
+      "size": "256x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2635,
+      "sat_after": 0.2125,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/weapons/held_saw.png",
+      "category": "weapons",
+      "size": "256x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2353,
+      "sat_after": 0.2451,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/z_bloater.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3544,
+      "sat_after": 0.3122,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/z_bloater_walk4.png",
+      "category": "characters",
+      "size": "512x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3639,
+      "sat_after": 0.3177,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/z_boss_hive.png",
+      "category": "characters",
+      "size": "224x224",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3175,
+      "sat_after": 0.305,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/z_boss_hive_walk4.png",
+      "category": "characters",
+      "size": "896x224",
+      "orig_mode": "RGBA",
+      "sat_before": 0.338,
+      "sat_after": 0.3162,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/z_boss_tyrant.png",
+      "category": "characters",
+      "size": "224x224",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2189,
+      "sat_after": 0.2502,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/z_boss_tyrant_walk4.png",
+      "category": "characters",
+      "size": "896x224",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2355,
+      "sat_after": 0.2591,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/z_brute.png",
+      "category": "characters",
+      "size": "160x160",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3476,
+      "sat_after": 0.3076,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/z_brute_walk4.png",
+      "category": "characters",
+      "size": "640x160",
+      "orig_mode": "RGBA",
+      "sat_before": 0.349,
+      "sat_after": 0.3069,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/z_runner.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2159,
+      "sat_after": 0.2495,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/z_runner_walk4.png",
+      "category": "characters",
+      "size": "512x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2176,
+      "sat_after": 0.2513,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/z_shield.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1544,
+      "sat_after": 0.2125,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/z_shield_walk4.png",
+      "category": "characters",
+      "size": "512x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.16,
+      "sat_after": 0.2188,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/z_spitter.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3145,
+      "sat_after": 0.2829,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/z_spitter_walk4.png",
+      "category": "characters",
+      "size": "512x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3251,
+      "sat_after": 0.287,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/z_stalker.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2815,
+      "sat_after": 0.2709,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/z_stalker_walk4.png",
+      "category": "characters",
+      "size": "512x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2859,
+      "sat_after": 0.2759,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/z_walker.png",
+      "category": "characters",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2528,
+      "sat_after": 0.2413,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/sprites/z_walker_walk4.png",
+      "category": "characters",
+      "size": "512x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.272,
+      "sat_after": 0.2467,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/app_icon.png",
+      "category": "ui",
+      "size": "512x512",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4478,
+      "sat_after": 0.313,
+      "corners_alpha_zero": false
+    },
+    {
+      "path": "assets/ui/icon_class_bio.png",
+      "category": "ui",
+      "size": "64x64",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2568,
+      "sat_after": 0.2294,
+      "corners_alpha_zero": false
+    },
+    {
+      "path": "assets/ui/icon_class_demo.png",
+      "category": "ui",
+      "size": "64x64",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3433,
+      "sat_after": 0.3035,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_class_infected.png",
+      "category": "ui",
+      "size": "64x64",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4052,
+      "sat_after": 0.3447,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_class_mech.png",
+      "category": "ui",
+      "size": "64x64",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2923,
+      "sat_after": 0.1805,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_class_phantom.png",
+      "category": "ui",
+      "size": "64x64",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1795,
+      "sat_after": 0.1167,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_drop.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2579,
+      "sat_after": 0.2421,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_firepower.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3132,
+      "sat_after": 0.2843,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_greed.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3045,
+      "sat_after": 0.2773,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_magnet.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2479,
+      "sat_after": 0.229,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_mutation.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3873,
+      "sat_after": 0.345,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_overclock.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.347,
+      "sat_after": 0.3077,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_perk_bio_blood_overflow.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2884,
+      "sat_after": 0.2703,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_perk_bio_crimson_cleave.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2685,
+      "sat_after": 0.256,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_perk_bio_gore_nova.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.274,
+      "sat_after": 0.26,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_perk_demo_chain_detonate.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2768,
+      "sat_after": 0.2605,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_perk_demo_rune_matrix.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3026,
+      "sat_after": 0.2775,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_perk_demo_thermo_stack.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3026,
+      "sat_after": 0.2788,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_perk_mech_arc_inherit.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2371,
+      "sat_after": 0.2294,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_perk_mech_field_overclock.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2326,
+      "sat_after": 0.2173,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_perk_mech_perma_turret.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2258,
+      "sat_after": 0.2157,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_perk_phantom_crit_ricochet.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2389,
+      "sat_after": 0.2318,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_perk_phantom_exec_mark.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2413,
+      "sat_after": 0.2331,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_perk_phantom_far_snipe.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2376,
+      "sat_after": 0.2283,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_perk_uni_momentum.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2557,
+      "sat_after": 0.2447,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_perk_uni_ricochet.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.243,
+      "sat_after": 0.2355,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_perk_uni_split.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2523,
+      "sat_after": 0.2424,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_reroll.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2929,
+      "sat_after": 0.2686,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_revive.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.336,
+      "sat_after": 0.3036,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icon_vitality.png",
+      "category": "ui",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2424,
+      "sat_after": 0.2244,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icons/icon_aegis_shield.png",
+      "category": "ui_icons",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3438,
+      "sat_after": 0.2234,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icons/icon_arc.png",
+      "category": "ui_icons",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2894,
+      "sat_after": 0.2119,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icons/icon_bearing.png",
+      "category": "ui_icons",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.344,
+      "sat_after": 0.3374,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icons/icon_blade.png",
+      "category": "ui_icons",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4522,
+      "sat_after": 0.4251,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icons/icon_bloodcore.png",
+      "category": "ui_icons",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.452,
+      "sat_after": 0.4203,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icons/icon_bone_spike.png",
+      "category": "ui_icons",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3501,
+      "sat_after": 0.3084,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icons/icon_capacitor.png",
+      "category": "ui_icons",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3217,
+      "sat_after": 0.2439,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icons/icon_crit_optic.png",
+      "category": "ui_icons",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3059,
+      "sat_after": 0.2054,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icons/icon_cryo.png",
+      "category": "ui_icons",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2374,
+      "sat_after": 0.1585,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icons/icon_drum.png",
+      "category": "ui_icons",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3225,
+      "sat_after": 0.2763,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icons/icon_frost.png",
+      "category": "ui_icons",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2126,
+      "sat_after": 0.1457,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icons/icon_missile.png",
+      "category": "ui_icons",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3606,
+      "sat_after": 0.3474,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icons/icon_molotov.png",
+      "category": "ui_icons",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.5252,
+      "sat_after": 0.4722,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icons/icon_napalm.png",
+      "category": "ui_icons",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.5073,
+      "sat_after": 0.4572,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icons/icon_rifle.png",
+      "category": "ui_icons",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2494,
+      "sat_after": 0.2003,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/icons/icon_saw.png",
+      "category": "ui_icons",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4367,
+      "sat_after": 0.413,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/npc_dr_lin.png",
+      "category": "characters",
+      "size": "384x384",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2093,
+      "sat_after": 0.1907,
+      "corners_alpha_zero": false
+    },
+    {
+      "path": "assets/ui/tactical/icon_achievements.png",
+      "category": "ui_tactical",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.5694,
+      "sat_after": 0.5026,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/tactical/icon_armory.png",
+      "category": "ui_tactical",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1236,
+      "sat_after": 0.1526,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/tactical/icon_bounty.png",
+      "category": "ui_tactical",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1833,
+      "sat_after": 0.1496,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/tactical/icon_codex.png",
+      "category": "ui_tactical",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2092,
+      "sat_after": 0.1652,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/tactical/icon_pet.png",
+      "category": "ui_tactical",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2466,
+      "sat_after": 0.1436,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/tactical/icon_settings.png",
+      "category": "ui_tactical",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.1709,
+      "sat_after": 0.1115,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/title_poster.jpg",
+      "category": "ui",
+      "size": "720x1280",
+      "orig_mode": "RGB",
+      "sat_before": 0.4226,
+      "sat_after": 0.2903,
+      "corners_alpha_zero": false
+    },
+    {
+      "path": "assets/ui/wasteland/btn_rust_red.png",
+      "category": "ui_wasteland",
+      "size": "360x108",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4881,
+      "sat_after": 0.4775,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/wasteland/btn_rust_sq.png",
+      "category": "ui_wasteland",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2205,
+      "sat_after": 0.2235,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/wasteland/btn_rust_steel.png",
+      "category": "ui_wasteland",
+      "size": "360x96",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2279,
+      "sat_after": 0.2294,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/wasteland/gauge_bezel_rust.png",
+      "category": "ui_wasteland",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2614,
+      "sat_after": 0.2653,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/wasteland/header_plaque_rust.png",
+      "category": "ui_wasteland",
+      "size": "360x80",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2262,
+      "sat_after": 0.2278,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/wasteland/icon_ark_radio.png",
+      "category": "ui_wasteland",
+      "size": "96x96",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2066,
+      "sat_after": 0.2058,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/ui/wasteland/panel_wasteland.png",
+      "category": "ui_wasteland",
+      "size": "320x320",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2533,
+      "sat_after": 0.254,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/vfx/vfx_acid_pool.png",
+      "category": "vfx",
+      "size": "256x256",
+      "orig_mode": "RGBA",
+      "sat_before": 0.7053,
+      "sat_after": 0.4374,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/vfx/vfx_blood_leech.png",
+      "category": "vfx",
+      "size": "144x144",
+      "orig_mode": "RGBA",
+      "sat_before": 0.7639,
+      "sat_after": 0.5567,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/vfx/vfx_bone_spear.png",
+      "category": "vfx",
+      "size": "160x160",
+      "orig_mode": "RGBA",
+      "sat_before": 0.6587,
+      "sat_after": 0.5131,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/vfx/vfx_demo_rune.png",
+      "category": "vfx",
+      "size": "160x160",
+      "orig_mode": "RGBA",
+      "sat_before": 0.7915,
+      "sat_after": 0.5461,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/vfx/vfx_explosion_ring.png",
+      "category": "vfx",
+      "size": "256x256",
+      "orig_mode": "RGBA",
+      "sat_before": 0.8064,
+      "sat_after": 0.5664,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/vfx/vfx_fire_pool.png",
+      "category": "vfx",
+      "size": "256x256",
+      "orig_mode": "RGBA",
+      "sat_before": 0.9307,
+      "sat_after": 0.6721,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/vfx/vfx_frost_nova.png",
+      "category": "vfx",
+      "size": "256x256",
+      "orig_mode": "RGBA",
+      "sat_before": 0.3413,
+      "sat_after": 0.11,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/vfx/vfx_melee_slash.png",
+      "category": "vfx",
+      "size": "160x160",
+      "orig_mode": "RGBA",
+      "sat_before": 0.484,
+      "sat_after": 0.36,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/vfx/vfx_plasma_arc.png",
+      "category": "vfx",
+      "size": "256x256",
+      "orig_mode": "RGBA",
+      "sat_before": 0.5938,
+      "sat_after": 0.2888,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/vfx/vfx_plasma_orb.png",
+      "category": "vfx",
+      "size": "128x128",
+      "orig_mode": "RGBA",
+      "sat_before": 0.4005,
+      "sat_after": 0.1786,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/vfx/vfx_spell_pulse.png",
+      "category": "vfx",
+      "size": "160x160",
+      "orig_mode": "RGBA",
+      "sat_before": 0.2298,
+      "sat_after": 0.1603,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/vfx/vfx_toxic_pool.png",
+      "category": "vfx",
+      "size": "256x256",
+      "orig_mode": "RGBA",
+      "sat_before": 0.6914,
+      "sat_after": 0.4391,
+      "corners_alpha_zero": true
+    },
+    {
+      "path": "assets/vfx/vfx_whip_slash.png",
+      "category": "vfx",
+      "size": "224x224",
+      "orig_mode": "RGBA",
+      "sat_before": 0.7494,
+      "sat_after": 0.5755,
+      "corners_alpha_zero": true
+    }
+  ]
+}
